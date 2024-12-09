@@ -22,7 +22,7 @@ If all checks pass, it exports the mod name, version, and folder as environment 
 | `MOD_VERSION` | The version of the mod |
 | `MOD_FOLDER` | The path to the mod folder |
 
-# Action: create
+# Action: compress
 
 The `Create zip` step packages your mod directory into a zip file. This is useful for preparing the mod for upload to the Factorio Mod Portal. It performs the following actions:
 
