@@ -44,7 +44,7 @@ The `Create zip` step packages your mod directory into a zip file. This is usefu
 |-------------|------------------------------|
 | `ZIP_FILE` | The path to the created zip file |
 
-# Action Upload
+# Action: Upload
 
 The `Upload Mod` step uploads the created zip file to the Factorio Mod Portal. It performs the following actions:
 
