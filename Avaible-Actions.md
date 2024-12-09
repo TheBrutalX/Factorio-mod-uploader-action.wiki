@@ -62,4 +62,5 @@ The `Upload Mod` step uploads the created zip file to the Factorio Mod Portal. I
 | `DOTIGNORE-FILE` | File to ignore specific file during compress | false | false | .factorioignore |
 
 **Output Variables**
+
 None
