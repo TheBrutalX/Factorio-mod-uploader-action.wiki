@@ -36,7 +36,7 @@ jobs:
 
 ```yaml
             - name: Validate Mod
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: validate
 ```
@@ -45,7 +45,7 @@ jobs:
 
 ```yaml
             - name: Create zip
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: compress
 ```
@@ -54,7 +54,7 @@ jobs:
 
 ```yaml
             - name: Upload Mod
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: upload
                   factorio-api-key: ${{ secrets.FACTORIO_API_KEY }}
@@ -82,17 +82,17 @@ jobs:
               uses: actions/checkout@v4
 
             - name: Validate Mod
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: validate
 
             - name: Create zip
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: compress
 
             - name: Upload Mod
-              uses: TheBrutalX/factorio-mod-uploader-action@v1
+              uses: TheBrutalX/factorio-mod-uploader-action@v2
               with:
                   action: upload
                   factorio-api-key: ${{ secrets.FACTORIO_API_KEY }}
