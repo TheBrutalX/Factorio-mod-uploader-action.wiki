@@ -1,7 +1,3 @@
-# Home
-
-Welcome to the Factorio-mod-uploader-action wiki!
-
 ## Quick Links
 
 - [Available Actions](https://github.com/TheBrutalX/Factorio-mod-uploader-action/wiki/Avaible-Actions)
